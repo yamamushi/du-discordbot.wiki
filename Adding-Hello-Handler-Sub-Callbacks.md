@@ -104,4 +104,6 @@ Now when a user enters (for example) `~prompt`, they will get prompted for input
 
 These callbacks will be reset when the bot is restarted, so no need to worry about prompts sticking around in the queue for eternity.
  
- 
+### See Also
+
+* [Adding Hello Handler To The Command Registry](https://github.com/yamamushi/du-discordbot/wiki/Adding-Hello-Handler-to-Command-Registry)
