@@ -1,6 +1,6 @@
 # du-discordbot
 
-A Dual Universe bot being developed for the unofficial Dual Universe discord.
+A Dual Universe bot being developed for the [unofficial Dual Universe discord](https://discord.me/dualuniverse).
 
 ## Features
 
