@@ -1,5 +1,3 @@
-### User Commands
-
 | Command       | Description   | Example Usage  |
 | ------------- | ------------- | ------------- |
 | balance  | Lists your current credits balance  | ~balance |
