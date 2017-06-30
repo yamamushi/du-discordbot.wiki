@@ -24,3 +24,8 @@ That's it!
 
 After the bot starts up, your handler will be added to the message reader queue, and when it encounters the configured string `~hello`, it will respond appropriately.
 
+### See Also
+
+* [Enabling HelloHandler](https://github.com/yamamushi/du-discordbot/wiki/Enabling-Hello-Handler)
+* [Hello Handler Sub-Callbacks](https://github.com/yamamushi/du-discordbot/wiki/Adding-Hello-Handler-Sub-Callbacks)
+* [Adding Hello Handler To The Command Registry](https://github.com/yamamushi/du-discordbot/wiki/Adding-Hello-Handler-to-Command-Registry)
