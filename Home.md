@@ -3,16 +3,16 @@
    * [Table of Contents](https://github.com/yamamushi/du-discordbot/wiki)
    * [du-discordbot](https://github.com/yamamushi/du-discordbot/wiki/About)
       * [Features](https://github.com/yamamushi/du-discordbot/wiki/About#features)
-      * [Commands]
+      * Commands
          * [Admin Commands](https://github.com/yamamushi/du-discordbot/wiki/Admin-Commands)
          * [Moderator Commands](https://github.com/yamamushi/du-discordbot/wiki/Moderator-Commands)
          * [User Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Commands)
-      * [Permissions]
+      * Permissions
          * [Ranks](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#ranks)
          * [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#user-permission-commands)
          * [Command Permissions](https://github.com/yamamushi/du-discordbot/wiki/Command-Permissions)
       * [Discord](https://github.com/yamamushi/du-discordbot/wiki/About#discord)
-   * [Developers Guide]
+   * [Developers Guide](https://github.com/yamamushi/du-discordbot/wiki/Developers-Guide)
       * [Docker](https://github.com/yamamushi/du-discordbot/wiki/Docker)
       * [Adding Commands](https://github.com/yamamushi/du-discordbot/wiki/Adding-Commands)
          * [Hello Handler](https://github.com/yamamushi/du-discordbot/wiki/Hello-Handler)
