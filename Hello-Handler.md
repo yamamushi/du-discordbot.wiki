@@ -44,4 +44,4 @@ You can save this file as `hello_handler.go`, I like the underscore in the filen
 
 ### See Also
 
-* [Hello Handler Sub-Callbacks](https://github.com/yamamushi/du-discordbot/wiki/Adding-Hello-Handler-Sub-Callbacks)
+* [Enabling HelloHandler](https://github.com/yamamushi/du-discordbot/wiki/Enabling-Hello-Handler)
