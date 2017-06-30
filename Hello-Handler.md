@@ -1,4 +1,3 @@
-### Hello Handler
 
 First, lets create our HelloHandler, which will listen for the string `hello` in every channel that our bot has access to. 
 
