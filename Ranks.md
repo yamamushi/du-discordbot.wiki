@@ -1,6 +1,4 @@
 
-### Ranks
-
 | Command       | Description   | Notes  |
 | ------------- | ------------- | ------------- |
 | owner | Configured owner of the bot, not the discord.  | Cannot be currently assigned |
@@ -12,12 +10,6 @@
 | streamer | Streamers (Twitch/etc.) | -planned- | 
 | recruiter | Recruiters | -planned-  | 
 | citizen | Discord Citizen | All users whom the bot has seen speak have this role. |
-
-### User Permission Commands
-
-| Command       | Description   | Example Usage  |
-| ------------- | ------------- | ------------- |
-| promote | Promotes a user to the selected group  | ~promote @yamamushi admin |
 
 
 ### See Also
