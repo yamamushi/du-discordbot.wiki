@@ -1,4 +1,3 @@
-### Enabling HelloHandler
 
 Cool, we've got a simple handler built, but how do we actually get it to listen to incoming messages?
 
