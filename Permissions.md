@@ -16,7 +16,7 @@ If a command is run that is in the registry (the command registry is an extra fe
 
 ### Permission Articles
 
-* [Ranks](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#ranks)
-* [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#user-permission-commands)
+* [Ranks](https://github.com/yamamushi/du-discordbot/wiki/Ranks)
+* [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permission-Commands)
 * [Command Permissions](https://github.com/yamamushi/du-discordbot/wiki/Command-Permissions)
 * [Channel Permissions](https://github.com/yamamushi/du-discordbot/wiki/Channel-Permissions)
