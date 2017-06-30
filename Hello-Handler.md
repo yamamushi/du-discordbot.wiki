@@ -41,3 +41,9 @@ That's it!
 As you can see, the process of adding more strings to listen for is fairly easy, just remember to take the command prefix into account.
 
 You can save this file as `hello_handler.go`, I like the underscore in the filename because it's easy for me to distinguish handler files in a directory listing.
+
+### See Also
+
+* [Enabling HelloHandler](https://github.com/yamamushi/du-discordbot/wiki/Enabling-Hello-Handler)
+* [Hello Handler Sub-Callbacks](https://github.com/yamamushi/du-discordbot/wiki/Adding-Hello-Handler-Sub-Callbacks)
+* [Adding Hello Handler To The Command Registry](https://github.com/yamamushi/du-discordbot/wiki/Adding-Hello-Handler-to-Command-Registry)
