@@ -1,4 +1,3 @@
-## Command Permissions
 
 The command registry is an internal permissions system for commands, which allows for limiting their usage as configured.
 
