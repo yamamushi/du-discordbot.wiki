@@ -1,5 +1,5 @@
 
-   * [du-discordbot](https://github.com/yamamushi/du-discordbot/wiki/About)
+   * [About](https://github.com/yamamushi/du-discordbot/wiki/About)
       * [Features](https://github.com/yamamushi/du-discordbot/wiki/About#features)
       * **Commands**
          * [Admin Commands](https://github.com/yamamushi/du-discordbot/wiki/Admin-Commands)
