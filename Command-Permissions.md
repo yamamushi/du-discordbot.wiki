@@ -24,3 +24,11 @@ There is an additional command for listing the commands available in your curren
 | Command       | Description   | Example Usage  |
 | ------------- | ------------- | ------------- |
 | list | Lists the permissions for the current channel | ~command list |
+
+
+### See Also
+
+* [Permissions](https://github.com/yamamushi/du-discordbot/wiki/Permissions)
+* [Ranks](https://github.com/yamamushi/du-discordbot/wiki/Ranks)
+* [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permission-Commands)
+* [Channel Permissions](https://github.com/yamamushi/du-discordbot/wiki/Channel-Permissions)
