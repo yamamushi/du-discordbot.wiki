@@ -1,4 +1,3 @@
-### Moderator Commands
 
 | Command       | Description   | Example Usage  |
 | ------------- | ------------- | ------------- |
