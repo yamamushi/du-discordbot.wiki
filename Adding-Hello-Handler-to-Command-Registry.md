@@ -1,6 +1,4 @@
  
-### Adding Hello Handler To The Command Registry 
-
 It is not required to use the command registry when adding handlers, however if you want to limit your command's usage to specific groups, channels, or users, you will need to register your command accordingly.
 
 Please refer to [Command Permission Commands](#command-permission-commands) for further information about the permission groups and how to manage them from within discord. 
