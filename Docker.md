@@ -1,4 +1,3 @@
-## Docker
 
 Launching this bot in docker is fairly straightforward.
 
