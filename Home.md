@@ -1,6 +1,4 @@
-=================
 
-   * [Table of Contents](https://github.com/yamamushi/du-discordbot/wiki)
    * [du-discordbot](https://github.com/yamamushi/du-discordbot/wiki/About)
       * [Features](https://github.com/yamamushi/du-discordbot/wiki/About#features)
       * **Commands**
