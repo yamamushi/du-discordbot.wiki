@@ -24,4 +24,13 @@ The three whitelist permissions can be managed with the following commands:
 | channel group | Manages the group settings of the channel | channel group add admin #admin-channel |
 | channel set | Sets a flag on the channel | channel set botlog #bot-channel |
 | channel unset| Unsets a flag from the channel | channel unset botlog #general |
+
+
+
+### See Also
+
+* [Permissions](https://github.com/yamamushi/du-discordbot/wiki/Permissions)
+* [Ranks](https://github.com/yamamushi/du-discordbot/wiki/Ranks)
+* [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permission-Commands)
+* [Command Permissions](https://github.com/yamamushi/du-discordbot/wiki/Command-Permissions)
  
