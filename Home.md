@@ -8,7 +8,7 @@
          * [Moderator Commands](https://github.com/yamamushi/du-discordbot/wiki/Moderator-Commands)
          * [User Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Commands)
       * [Permissions](https://github.com/yamamushi/du-discordbot/wiki/Permissions)
-         * [Ranks](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#ranks)
+         * [Ranks](https://github.com/yamamushi/du-discordbot/wiki/Ranks)
          * [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#user-permission-commands)
          * [Command Permissions](https://github.com/yamamushi/du-discordbot/wiki/Command-Permissions)
          * [Channel Permissions](https://github.com/yamamushi/du-discordbot/wiki/Channel-Permissions)
