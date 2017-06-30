@@ -1,5 +1,3 @@
-Hello Handler Sub-Callbacks
-
 
 You may be wondering, "I've got a handler ready but how do I prompt for user input?". Well _du-discordbot_ has a callback handler built for this purpose. It's rough, but don't worry it's not the worst thing in the world.
 
