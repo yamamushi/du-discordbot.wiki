@@ -1,5 +1,3 @@
-### Admin Commands
-
 
 | Command       | Description   | Example Usage  |
 | ------------- | ------------- | ------------- |
