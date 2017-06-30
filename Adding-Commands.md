@@ -5,8 +5,6 @@ This should serve as a guide for how the control flow of the callback system wor
 
 To do this, I'll walk through the process of adding a "Hello" handler, and then the process of adding sub callback handlers.
 
-## Table of Contents
-
     * [Hello Handler](https://github.com/yamamushi/du-discordbot/wiki/Hello-Handler)
     * [Enabling HelloHandler](https://github.com/yamamushi/du-discordbot/wiki/Enabling-Hello-Handler)
     * [Hello Handler Sub-Callbacks](https://github.com/yamamushi/du-discordbot/wiki/Adding-Hello-Handler-Sub-Callbacks)
