@@ -11,6 +11,7 @@
          * [Ranks](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#ranks)
          * [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#user-permission-commands)
          * [Command Permissions](https://github.com/yamamushi/du-discordbot/wiki/Command-Permissions)
+         * [Channel Permissions](https://github.com/yamamushi/du-discordbot/wiki/Channel-Permissions)
       * [Discord](https://github.com/yamamushi/du-discordbot/wiki/About#discord)
    * [Developers Guide](https://github.com/yamamushi/du-discordbot/wiki/Developers-Guide)
       * [Docker](https://github.com/yamamushi/du-discordbot/wiki/Docker)
