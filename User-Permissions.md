@@ -19,3 +19,10 @@
 | ------------- | ------------- | ------------- |
 | promote | Promotes a user to the selected group  | ~promote @yamamushi admin |
 
+
+### See Also
+
+* [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permissions#user-permission-commands)
+* [Command Permissions](https://github.com/yamamushi/du-discordbot/wiki/Command-Permissions)
+* [Channel Permissions](https://github.com/yamamushi/du-discordbot/wiki/Channel-Permissions)
+
