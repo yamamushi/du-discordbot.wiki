@@ -1,4 +1,3 @@
-## Permissions 
 
 _du-discordbot_ uses an internal permission system for group assignment. 
 
