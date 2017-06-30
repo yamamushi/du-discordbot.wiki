@@ -19,3 +19,9 @@ A Dual Universe bot being developed for the [unofficial Dual Universe discord](h
 - [ ] More Games!
 - [ ] A Prize system for spending the credits from winning games
 - [ ] Reminders / Notifications
+
+## Discord
+
+Join us on Discord @ [http://discord.me/dualuniverse](http://discord.me/dualuniverse)
+
+
