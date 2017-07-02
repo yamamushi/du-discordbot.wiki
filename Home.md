@@ -5,6 +5,8 @@
          * [Admin Commands](https://github.com/yamamushi/du-discordbot/wiki/Admin-Commands)
          * [Moderator Commands](https://github.com/yamamushi/du-discordbot/wiki/Moderator-Commands)
          * [User Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Commands)
+      * [Banking](https://github.com/yamamushi/du-discordbot/wiki/Banking)
+      * [Wallet](https://github.com/yamamushi/du-discordbot/wiki/Wallet)
       * [Permissions](https://github.com/yamamushi/du-discordbot/wiki/Permissions)
          * [Ranks](https://github.com/yamamushi/du-discordbot/wiki/Ranks)
          * [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permission-Commands)
