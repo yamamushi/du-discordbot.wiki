@@ -1,10 +1,10 @@
 
-Running the `bank` command will launch the banking menu within a private chat.
+Running the `bank` command will launch the bank menu within a private chat.
 
-The banking interface offers several commands for interacting with your bank account. While not currently an issue, banking your funds will protect them from being taken out of your wallet in the future. It also prevents users from seeing how much you have. 
+The bank interface offers several commands for interacting with your bank account. While not currently an issue, banking your funds will protect them from being taken out of your wallet in the future. It also prevents users from seeing how much you have. 
 
 
-### Banking Commands
+### Bank Commands
 
 | Command       | Description   | Example Usage  |
 | ------------- | ------------- | ------------- |
