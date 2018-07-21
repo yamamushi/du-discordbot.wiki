@@ -1,10 +1,10 @@
 
    * [About](https://github.com/yamamushi/du-discordbot/wiki/About)
       * [Features](https://github.com/yamamushi/du-discordbot/wiki/About#features)
-      * **Commands**
-         * [Admin Commands](https://github.com/yamamushi/du-discordbot/wiki/Admin-Commands)
-         * [Moderator Commands](https://github.com/yamamushi/du-discordbot/wiki/Moderator-Commands)
-         * [User Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Commands)
+   * **Commands**
+      * [Admin Commands](https://github.com/yamamushi/du-discordbot/wiki/Admin-Commands)
+      * [Moderator Commands](https://github.com/yamamushi/du-discordbot/wiki/Moderator-Commands)
+      * [User Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Commands)
       * [Updated Commands](https://github.com/yamamushi/du-discordbot/wiki/Updated-Commands)
       * [Autoroles](https://github.com/yamamushi/du-discordbot/wiki/Autoroles)
       * [Forum Authorization (NDA Access)](https://github.com/yamamushi/du-discordbot/wiki/Forum-Authorization-(NDA-Access))
