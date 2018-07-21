@@ -7,6 +7,7 @@
          * [User Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Commands)
       * [Updated Commands](https://github.com/yamamushi/du-discordbot/wiki/Updated-Commands)
       * [Autoroles](https://github.com/yamamushi/du-discordbot/wiki/Autoroles)
+      * [Forum Authorization (NDA Access)](https://github.com/yamamushi/du-discordbot/wiki/Forum-Authorization-(NDA-Access))
       * [Permissions](https://github.com/yamamushi/du-discordbot/wiki/Permissions)
          * [Ranks](https://github.com/yamamushi/du-discordbot/wiki/Ranks)
          * [User Permission Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Permission-Commands)
