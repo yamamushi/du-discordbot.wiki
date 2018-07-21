@@ -1,5 +1,23 @@
 # Autoroles
 
+## Commands
+
+
+## Autoroles
+
+| Command       | Description   | Notes  |
+| ------------- | ------------- | ------------- |
+| list | list auto roles and their id's|  |
+|add| add an auto role in JSON format|  |
+|edit|adjust the properties of an auto role|  |
+|sync| manually sync the order of all auto roles in discord|  |
+|remove| remove an auto role|  |
+|debug| provides debug output to console|  |
+|whitelist| disables autorole on a user mention|  |
+|flush|manually flush the role update queue - disabled|  |
+|json| display a role in json format|  |
+
+
 ## Current Roles
 
 1) Mythical - Timeout: 730d
