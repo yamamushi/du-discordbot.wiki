@@ -1,9 +1,5 @@
-# Autoroles
 
 ## Commands
-
-
-## Autoroles
 
 | Command       | Description   | Notes  |
 | ------------- | ------------- | ------------- |
