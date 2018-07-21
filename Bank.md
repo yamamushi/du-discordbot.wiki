@@ -1,3 +1,4 @@
+# The bank system is currently unused and serves no immediate purpose
 
 Running the `bank` command will launch the bank menu within a private chat.
 
