@@ -4,20 +4,20 @@ This page documents the commands involved in the recruitment utility, and how th
 
 | Command       | Description   | Notes  |
 | ------------- | ------------- | ------------- |
-| help | | |
-| new |   |  |
-| delete | | |
-| admindelete| | |
-| setlimit| | |
-| forcepost| | |
-| info| | |
-| validate| | |
-| queue| | |
-| list| | |
-| approve| | |
-| deny/reject| | |
-| fixads | | |
-| fixusers | | |
+| help | prints out a help menu with commands | |
+| new | starts the process of creating a new advertisement  |  |
+| delete | provides a list of a users ads and prompts for one to delete | |
+| admindelete| forcefully deletes an advertisement (no prompt is provided either) | |
+| setlimit| sets a users recruitment ad limit (default limit is 1)| |
+| forcepost| skips the timer and forces the next post in the queue to be posted| |
+| info| displays information about a given advertisement | |
+| validate| validates an advertisement to reset the timer on its expiration| |
+| queue| displays information about the current advertisement queue | |
+| list| lists all advertisements on the server | |
+| approve| approves a new advertisement | |
+| deny/reject| rejects an advertisement with a provided reason | |
+| fixads | forces the ads db to be repaired (hard disabled)| |
+| fixusers | forces the users db to be repaired (hard disabled)| |
 
 # Process
 
