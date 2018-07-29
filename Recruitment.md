@@ -1,6 +1,7 @@
 This page documents the commands involved in the recruitment utility, and how the recruitment system is supposed to work. 
 
 #Commands 
+
 | Command       | Description   | Notes  |
 | ------------- | ------------- | ------------- |
 | help | | |
