@@ -2,6 +2,7 @@
    * [About](https://github.com/yamamushi/du-discordbot/wiki/About)
       * [Features](https://github.com/yamamushi/du-discordbot/wiki/About#features)
    * **Commands**
+      * [Configuration](https://github.com/yamamushi/du-discordbot/wiki/Configuration)
       * [Admin Commands](https://github.com/yamamushi/du-discordbot/wiki/Admin-Commands)
       * [Moderator Commands](https://github.com/yamamushi/du-discordbot/wiki/Moderator-Commands)
       * [User Commands](https://github.com/yamamushi/du-discordbot/wiki/User-Commands)
