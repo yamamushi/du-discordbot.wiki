@@ -31,5 +31,7 @@ There is a UI system that allows for easy application moderation, however, it wi
 
 If an advertisement is not responding to the UI, it can be managed as follows:
 
-`~recruitment approve <id>`
-`~recruitment deny <id>`
+```
+~recruitment approve <id>
+~recruitment deny <id>
+```
