@@ -33,5 +33,11 @@ If an advertisement is not responding to the UI, it can be managed as follows:
 
 ```
 ~recruitment approve <id>
-~recruitment deny <id>
+~recruitment deny <id> <reason>
+```
+
+Upon rejecting a recruitment manually, a reason will be required which will then be sent to the user. If you provide the word "shadow" as a reason, they will not receive a notification that their ad was rejected.
+
+```
+~recruitment deny <id> shadow 
 ```
